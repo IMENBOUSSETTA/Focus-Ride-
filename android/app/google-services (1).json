@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "556790769241",
+    "project_id": "driveapp-65f27",
+    "storage_bucket": "driveapp-65f27.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:556790769241:android:e786e299ad994eb56bb348",
+        "android_client_info": {
+          "package_name": "com.example.pcdd"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC4NhMlSZ3H2I6T44WRZgwsxOdJC21sR3I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
